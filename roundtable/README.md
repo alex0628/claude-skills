@@ -25,15 +25,26 @@
 
 ## 安裝
 
+### 方法一：git clone（推薦）
+
 ```bash
-# 複製到 Claude Code skills 目錄
-cp -r roundtable ~/.claude/skills/roundtable
+git clone https://github.com/alex0628/claude-skills.git
+cp -r claude-skills/roundtable ~/.claude/skills/roundtable
 ```
 
-或手動下載：
+### 方法二：手動下載
 
-1. 下載 `roundtable/` 資料夾
+1. 下載此 repo 的 `roundtable/` 資料夾
 2. 放到 `~/.claude/skills/roundtable/`
+
+### Windows 路徑
+
+```powershell
+# Windows 使用者將 ~/.claude 替換為
+C:\Users\<你的使用者名稱>\.claude\skills\roundtable
+```
+
+安裝後重啟 Claude Code，skill 會自動載入。
 
 ## 使用方式
 
